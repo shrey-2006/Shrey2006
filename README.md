@@ -1,6 +1,5 @@
 # 💫 About Me:
-# 💫 About Me:
-# 💫 About Me:
+
 🚀 I'm a B.Tech IT student passionate about building real-world technology solutions using AI, web development, and cloud computing.<br><br>🔭 Currently working on projects like AI Healthcare Triage System, Projexly productivity platform, Eco Budget Smart Money and Carbon Planner for environmental sustainability.<br><br>🌱 Currently learning Machine Learning, Cloud Computing, and scalable web application development.<br><br>💡 Interested in developing intelligent systems that solve real-world problems in healthcare, finance, productivity, and sustainability.<br><br>💬 Ask me about Python, AI-based applications, web development, and Raspberry Pi projects.
 
 
