@@ -1,5 +1,6 @@
 # 💫 About Me:
 # 💫 About Me:
+# 💫 About Me:
 🚀 I'm a B.Tech IT student passionate about building real-world technology solutions using AI, web development, and cloud computing.<br><br>🔭 Currently working on projects like AI Healthcare Triage System, Projexly productivity platform, Eco Budget Smart Money and Carbon Planner for environmental sustainability.<br><br>🌱 Currently learning Machine Learning, Cloud Computing, and scalable web application development.<br><br>💡 Interested in developing intelligent systems that solve real-world problems in healthcare, finance, productivity, and sustainability.<br><br>💬 Ask me about Python, AI-based applications, web development, and Raspberry Pi projects.
 
 
@@ -13,7 +14,10 @@
 ![](https://streak-stats.demolab.com/?user=shrey-2006&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shrey-2006&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=shrey-2006&limit=5&theme=radical&combine_all_yearly_contributions=true)
+
 ---
-[![](https://komarev.com/ghpvc/?username=shrey-2006&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
